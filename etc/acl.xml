@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<acl xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+  <resources>
+    <resource id="Magento_Backend::admin">
+      <resource id="Magento_Config::config">
+        <resource id="Magento_Shipping::config_shipping">
+          <resource id="Custom_StorePickup::config_storepickup" title="Configurar Retirado na Loja" sortOrder="10"/>
+        </resource>
+      </resource>
+    </resource>
+  </resources>
+</acl>

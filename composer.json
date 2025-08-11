@@ -1,0 +1,16 @@
+{
+  "name": "custom/module-store-pickup",
+  "description": "Shipping method: Retirado na Loja (pickup in store) without external quote.",
+  "type": "magento2-module",
+  "version": "1.0.0",
+  "require": {
+    "php": ">=7.4",
+    "magento/framework": "*",
+    "magento/module-shipping": "*",
+    "magento/module-sales": "*"
+  },
+  "autoload": {
+    "files": [ "registration.php" ],
+    "psr-4": { "Custom\\StorePickup\\": "" }
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+  <default>
+    <carriers>
+      <custom_storepickup>
+        <active>1</active>
+        <title>Retirado na Loja</title>
+        <name>Retirado na Loja</name>
+        <sallowspecific>0</sallowspecific>
+        <sort_order>10</sort_order>
+        <model>Custom\StorePickup\Model\Carrier\StorePickup</model>
+        <price>0.00</price>
+        <handling_type>F</handling_type>
+        <specificerrmsg>Método de entrega indisponível</specificerrmsg>
+        <showmethod>1</showmethod>
+      </custom_storepickup>
+    </carriers>
+  </default>
+</config>
